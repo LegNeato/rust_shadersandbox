@@ -1,0 +1,11 @@
+[package]
+name = "host"
+version = "0.1.0"
+
+[dependencies]
+env_logger = "0.11.8"
+wgpu = "26.0.1"
+winit = "0.30.12"
+
+[build-dependencies]
+spirv-builder = "0.9"
